@@ -1,0 +1,11 @@
+# Copy this file to config.txt (same folder) and fill in what you use. Lines starting with # are ignored. Keep config.txt private.
+TELEGRAM_BOT_TOKEN=
+TELEGRAM_CHAT_ID=358554975
+# Alert when a product is this many percent below its median price of the last 30 days (needs 5 days of history first).
+DROP_PERCENT=15
+# Optional price-per-kg targets in pounds. Remove the # to use one.
+# TARGET_PER_KG_BEEF_JOINT=9
+# TARGET_PER_KG_LAMB_JOINT=10
+# TARGET_PER_KG_SALMON=12
+# 1 = run the browser hidden. 0 = a browser window flashes up during the run (less likely to be blocked, so keep 0).
+HEADLESS=0

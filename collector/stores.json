@@ -1,0 +1,12 @@
+{
+  "queries": ["beef joint", "lamb joint", "salmon side"],
+  "stores": {
+    "Tesco":      {"enabled": true,  "search": "https://www.tesco.com/groceries/en-GB/search?query={q}"},
+    "Sainsburys": {"enabled": true,  "search": "https://www.sainsburys.co.uk/gol-ui/SearchResults/{q}"},
+    "Asda":       {"enabled": true,  "search": "https://groceries.asda.com/search/{q}"},
+    "Morrisons":  {"enabled": true,  "search": "https://groceries.morrisons.com/search?entry={q}"},
+    "Aldi":       {"enabled": true,  "search": "https://www.aldi.co.uk/results?q={q}"},
+    "Lidl":       {"enabled": false, "search": "https://www.lidl.co.uk/q/search?q={q}", "note": "no online grocery shop; weekly offers only. Off until we find a page that works."},
+    "Costco":     {"enabled": false, "search": "https://www.costco.co.uk/search?text={q}", "note": "prices are for members only after login; this program never logs in. Off."}
+  }
+}

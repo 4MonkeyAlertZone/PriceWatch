@@ -1,0 +1,7 @@
+collector/config.txt
+collector/pricewatch.db
+collector/state.json
+collector/snapshots/
+collector/pricewatch_run.log
+collector/latest_prices.csv
+__pycache__/
